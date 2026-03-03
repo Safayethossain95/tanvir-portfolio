@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Manrope, ui-sans-serif, system-ui;
+  color: #0d0d0d;
+  background: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #0d0d0d;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-5xl px-4 md:px-6;
+}
+
+.mock-shot {
+  background: radial-gradient(circle at 30% 30%, #767676 0%, #2b2b2b 45%, #131313 100%);
+}
+
+.mock-phone {
+  background: linear-gradient(165deg, #ffffff 0%, #f3f3f3 40%, #d8d8d8 100%);
+}
+
+.noise-band {
+  background-image: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.08) 0%, transparent 45%),
+    linear-gradient(140deg, #050505 10%, #141414 45%, #090909 100%);
+}
