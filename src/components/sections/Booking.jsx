@@ -109,7 +109,7 @@ export default function Booking({ bookingApiUrl, onBookingSubmitted }) {
 
   return (
     <section
-      className='relative overflow-hidden bg-[#040608] py-16 text-white md:py-20'
+      className='relative overflow-hidden bg-[#040608] py-16 text-white md:py-20 mt-10'
       style={{
         backgroundImage:
           "url('https://bponi.sgp1.cdn.digitaloceanspaces.com/bponi/file/99158448-728e-429e-8ce3-078594c5ad78.png')",
@@ -145,7 +145,7 @@ export default function Booking({ bookingApiUrl, onBookingSubmitted }) {
                 <img src="https://bponi.sgp1.cdn.digitaloceanspaces.com/bponi/file/0fd6e7f6-dac5-49ab-b8df-7541dc84c9e7.png" alt="" /></span>
                 30 min
               </p>
-              <p className='flex items-start gap- leading-relaxed'>
+              <p className='flex items-start gap-3 leading-relaxed'>
                 <span className='mt-0.5 inline-flex h-4 w-4 items-center justify-center rounded border border-white/50 text-[9px]'>
                 <img src="https://bponi.sgp1.cdn.digitaloceanspaces.com/bponi/file/93bddeab-d72c-4d3b-a3dc-d20fadd6354d.png" alt="" />
                 </span>
@@ -259,8 +259,8 @@ export default function Booking({ bookingApiUrl, onBookingSubmitted }) {
               />
               <p className='text-[10px] text-[#aab4c3]'>Tanvir Rayhan</p>
             </div>
-            <p className='mt-3 text-[12px] font-semibold text-[#ff7a1a]'>
-              Touch with me <span className='text-[14px]'>-&gt;</span>
+            <p className='mt-3 flex gap-3 text-[12px] font-semibold text-[#ff7a1a]'>
+              Touch with me <span className='text-[14px]'><img src="https://bponi.sgp1.cdn.digitaloceanspaces.com/bponi/file/e28c0dc9-c719-48c0-8d9d-0c36376118ef.png" alt="" /></span>
             </p>
           </a>
 
