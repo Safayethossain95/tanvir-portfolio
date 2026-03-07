@@ -36,18 +36,19 @@ export default function ServicesBandSection() {
   const activeService = services[activeIndex]
 
   return (
-    <section className='py-12 '>
+    <section className='py-10 md:py-12'>
       <div className='w-full bg-[#040507]'>
-        <div className="section-shell">
-
-        <article className='rounded-xl  px-6 py-10 text-white md:px-10 md:py-20'>
-          <div className='grid gap-10 md:grid-cols-[280px_1fr] md:items-center'>
+        <div className='section-shell'>
+          <article className='rounded-xl px-4 py-7 text-white md:px-10 md:py-20'>
+            <div className='grid gap-7 md:grid-cols-[280px_1fr] md:items-center md:gap-10'>
             <div>
               <div className='rounded-md border border-[#1a1b1f] bg-[#0a0b0f] p-2'>
                 <img src={activeService.image} alt={activeService.title} className='h-[140px] w-full rounded object-cover md:h-[165px]' />
               </div>
-              <p className='mt-5 text-xs text-[#8a8e95]'>{activeService.subtitle}</p>
-              <p className='mt-2 max-w-[220px] text-xs leading-6 text-[#e6e6e7]'>{activeService.description}</p>
+              <p className='mt-4 text-[11px] text-[#8a8e95] md:text-xs'>{activeService.subtitle}</p>
+              <p className='mt-2 max-w-[260px] text-[11px] leading-5 text-[#e6e6e7] md:max-w-[220px] md:text-xs md:leading-6'>
+                {activeService.description}
+              </p>
             </div>
 
             <div>
@@ -61,10 +62,12 @@ export default function ServicesBandSection() {
                     onFocus={() => setActiveIndex(index)}
                     className='group w-full border-b border-[#1a1b1f] py-1 text-left md:py-2'
                   >
-                    <span className={`relative inline-block pr-12 text-[50px] font-medium leading-[1.08] tracking-[-0.03em] md:pr-14 md:text-[74px] ${active ? 'text-white' : 'text-[#2c2f36]'}`}>
+                    <span
+                      className={`relative inline-block pr-10 text-[34px] font-medium leading-[1.08] tracking-[-0.03em] md:pr-14 md:text-[74px] ${active ? 'text-white' : 'text-[#2c2f36]'}`}
+                    >
                       {service.title}
                       <span
-                        className={`absolute right-0 top-[0.15em] text-xs font-bold tracking-[0.12em] md:top-[0.1em] ${
+                        className={`absolute right-0 top-[0.16em] text-[9px] font-bold tracking-[0.1em] md:top-[0.1em] md:text-xs ${
                           active ? 'text-[#ff5b4e]' : 'text-[#5d616a]'
                         }`}
                       >
@@ -76,7 +79,7 @@ export default function ServicesBandSection() {
               })}
             </div>
           </div>
-        </article>
+          </article>
         </div>
       </div>
     </section>

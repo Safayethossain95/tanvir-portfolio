@@ -32,7 +32,7 @@ export default function FAQSection() {
   const setActiveFaq = useUiStore((state) => state.setActiveFaq)
 
   return (
-    <section className='bg-[#f3f3f4] py-14 md:py-20'>
+    <section className='bg-[#f3f3f4] py-10 md:py-20'>
       <div className='section-shell max-w-6xl'>
         <div className='mx-auto max-w-4xl text-center'>
           <h2 className='text-[30px] font-bold leading-[0.98] tracking-[-0.03em] text-[#0d1118] md:text-[44px]'>
@@ -43,13 +43,13 @@ export default function FAQSection() {
           </p>
         </div>
 
-        <div className='mx-auto mt-10 grid max-w-6xl gap-4 md:grid-cols-[8fr_4fr] md:items-start md:gap-5'>
+        <div className='mx-auto mt-7 grid max-w-6xl gap-3 md:mt-10 md:grid-cols-[8fr_4fr] md:items-start md:gap-5'>
           <div className='space-y-2.5'>
             {faqs.map((faq, index) => {
               const open = activeFaq === index
 
               return (
-                <div key={faq.q} className='rounded-[12px] border border-[#e3e5e9] bg-[#e5e7eb] px-5 py-4'>
+                <div key={faq.q} className='rounded-[12px] border border-[#e3e5e9] bg-[#e5e7eb] px-4 py-3 md:px-5 md:py-4'>
                   <button
                     className='flex w-full items-center justify-between gap-4 text-left text-[11px] font-medium text-[#495364] md:text-[12px]'
                     onClick={() => setActiveFaq(index)}
@@ -63,18 +63,18 @@ export default function FAQSection() {
             })}
           </div>
 
-          <aside className='flex min-h-[200px] flex-col rounded-2xl bg-[radial-gradient(circle_at_78%_35%,rgba(118,118,118,0.5)_0%,rgba(48,49,53,1)_48%,rgba(45,46,49,1)_100%)] p-6 text-white'>
+          <aside className='flex min-h-[180px] flex-col rounded-2xl bg-[radial-gradient(circle_at_78%_35%,rgba(118,118,118,0.5)_0%,rgba(48,49,53,1)_48%,rgba(45,46,49,1)_100%)] p-4 text-white md:min-h-[200px] md:p-6'>
             <img
               src='https://bponi.sgp1.cdn.digitaloceanspaces.com/bponi/file/ca57befa-f865-42e4-9716-c16e9913628b.png'
               alt='Tanvir avatar'
               className='h-11 w-11 rounded-full border border-white/30 object-cover'
             />
-            <p className='mt-5 max-w-[190px] text-[16px] font-semibold leading-[1.2] text-[#edf0f4] md:text-[18px]'>
+            <p className='mt-4 max-w-[190px] text-[14px] font-semibold leading-[1.2] text-[#edf0f4] md:mt-5 md:text-[18px]'>
               <span className='block'>Feel free to reach out</span>
               <span className='block'>whenever you have</span>
               <span className='block text-[#bcc2cb]'>questions.</span>
             </p>
-            <button className='mt-6 w-fit rounded-full bg-[#70767f] px-6 py-2.5 text-[11px] font-semibold text-[#f2f4f7] transition hover:bg-[#808690]'>
+            <button className='mt-5 w-fit rounded-full bg-[#70767f] px-5 py-2 text-[10px] font-semibold text-[#f2f4f7] transition hover:bg-[#808690] md:mt-6 md:px-6 md:py-2.5 md:text-[11px]'>
               Ask Question
             </button>
           </aside>

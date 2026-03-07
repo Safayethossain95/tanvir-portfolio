@@ -44,3 +44,31 @@ img {
   background-image: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.08) 0%, transparent 45%),
     linear-gradient(140deg, #050505 10%, #141414 45%, #090909 100%);
 }
+
+@media (max-width: 1023px) {
+  .cta-mobile-shell {
+    padding-bottom: 3rem;
+  }
+
+  .cta-mobile-title {
+    margin-top: 1.75rem;
+    margin-bottom: 1.75rem;
+    width: 100%;
+    max-width: 290px;
+  }
+
+  .cta-mobile-group {
+    margin-top: 1rem;
+  }
+
+  .cta-mobile-btn {
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+  }
+
+  .cta-mobile-default,
+  .cta-mobile-hover {
+    width: 100%;
+    max-width: 250px;
+  }
+}
