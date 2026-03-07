@@ -1,5 +1,6 @@
 import Header from './components/layout/Header'
 import AboutSection from './components/sections/AboutSection'
+import Booking from './components/sections/Booking'
 import CTASection from './components/sections/CTASection'
 import FAQSection from './components/sections/FAQSection'
 import FooterSection from './components/sections/FooterSection'
@@ -25,6 +26,7 @@ function App() {
       <TestimonialSection />
       <FAQSection />
       <CTASection />
+      <Booking />
       <FooterSection />
     </div>
   )
