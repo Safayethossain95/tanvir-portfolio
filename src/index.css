@@ -16,6 +16,11 @@ body {
   margin: 0;
   background: #fff;
   color: #0d0d0d;
+  overflow-x: hidden;
+}
+
+html {
+  overflow-x: hidden;
 }
 
 img {
